@@ -1,0 +1,16 @@
+lichess:
+  api_url: https://lichess.org
+  token_env: LICHESS_TOKEN
+  accept_standard_challenges: true
+
+engine:
+  path: engines/stockfish/stockfish-linux-x86-64-universal
+  threads: 2
+  hash_mb: 512
+  max_move_time_seconds: 0.5
+
+trial:
+  max_full_moves: 20
+  expired_skill_level: 0
+  expired_depth: 1
+  warning_message: "⚠️ Your free trial of Stockfish Max has expired. Switching to 200 Elo mode."

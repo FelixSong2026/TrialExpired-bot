@@ -1,6 +1,12 @@
 # Prerequisites
 *.d
 
+# Local Python and engine setup
+.venv/
+__pycache__/
+*.py[cod]
+engines/
+
 # Compiled Object files
 *.slo
 *.lo
