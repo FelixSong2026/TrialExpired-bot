@@ -2,7 +2,7 @@
 
 A Lichess bot that plays with Stockfish 19 at full skill for the first 20 full
 moves. From full move 21 onward, it announces the trial expiry and plays at
-Stockfish Skill Level 0 and depth 1, approximately 600-800 Elo.
+Stockfish Skill Level 0 and depth 1, approximately 800-1000 Elo.
 
 ## Setup
 
@@ -52,5 +52,5 @@ that supplies the token. Do not put the token in the config file.
 The bot automatically accepts all standard-chess challenges, regardless of
 time control or rating. It uses Stockfish Skill Level 20 through full move 20.
 From full move 21 onward, it sends the configured player-chat warning once per
-game, then uses Skill Level 0 and depth 1, approximately 600-800 Elo. Both modes have a 0.5-second
+game, then uses Skill Level 0 and depth 1, approximately 800-1000 Elo. Both modes have a 0.5-second
 per-move search limit, independent of the Lichess time control.
