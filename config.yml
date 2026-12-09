@@ -13,4 +13,4 @@ trial:
   max_full_moves: 20
   expired_skill_level: 0
   expired_depth: 1
-  warning_message: "⚠️ Your free trial of Stockfish Max has expired. Switching to 200 Elo mode."
+  warning_message: "⚠️ Your free trial of Stockfish Max has expired. Switching to approximately 600-800 Elo mode."
